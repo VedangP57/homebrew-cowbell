@@ -2,7 +2,7 @@ class Cowbell < Formula
   desc "Hear your Claude Code sessions aloud and talk back, with a local voice"
   homepage "https://github.com/VedangP57/cowbell"
   url "https://github.com/VedangP57/cowbell/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "4f3110bf974989d78b90152d2505fb8dd50df0b6116c0013efc9953d226458ca"
   license "MIT"
 
   depends_on arch: :arm64
